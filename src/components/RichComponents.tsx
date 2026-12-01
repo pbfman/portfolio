@@ -1,5 +1,5 @@
 import React from 'react';
-import { Terminal, Cloud, Cpu, Layout, ExternalLink } from 'lucide-react';
+import { Terminal, Cloud, Cpu, Layout, ExternalLink, Database, Zap } from 'lucide-react';
 
 export const SkillsComponent: React.FC = () => {
   const skillCategories = [
@@ -9,9 +9,19 @@ export const SkillsComponent: React.FC = () => {
       skills: ["C# .NET", "EF Core", "ASP.NET Core", "Python", "Java", "Microservices", "REST"]
     },
     {
-      title: "AI & Data",
+      title: "AI",
       icon: <Cpu className="text-purple-400" />,
-      skills: ["LLMs", "Google Gemini", "OpenAI GPT", "Prompt Engineering", "Neural Networks", "GANs", "Image Generation", "SQL", "PostgreSQL"]
+      skills: ["LLMs", "Google Gemini", "OpenAI GPT", "Prompt Engineering", "Neural Networks", "GANs", "Image Generation"]
+    },
+    {
+      title: "Data Engineering",
+      icon: <Database className="text-cyan-400" />,
+      skills: ["Databricks", "Data Pipelines", "SQL", "PostgreSQL"]
+    },
+    {
+      title: "Energy Trading",
+      icon: <Zap className="text-yellow-400" />,
+      skills: ["ETRM", "Coral"]
     },
     {
       title: "Cloud & DevOps",

@@ -20,7 +20,7 @@ export const knowledgeBase: KnowledgeEntry[] = [
     priority: 2
   },
   {
-    keywords: ['skill', 'stack', 'tech', 'technology', 'technologies', 'language', 'framework', 'program', 'c#', '.net', 'ai', 'python'],
+    keywords: ['skill', 'stack', 'tech', 'technology', 'technologies', 'language', 'framework', 'program', 'c#', '.net', 'ai', 'python', 'data', 'databricks', 'etrm', 'coral', 'energy'],
     responseType: 'skills',
     priority: 3
   },
