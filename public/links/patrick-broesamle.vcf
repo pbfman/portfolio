@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Brösamle;Patrick;;;
+FN:Patrick Brösamle
+TITLE:Software Engineer
+EMAIL;TYPE=INTERNET,PREF:patrick@broesamle.dev
+URL:https://patrick.broesamle.dev
+X-SOCIALPROFILE;TYPE=linkedin:https://de.linkedin.com/in/patrick-br%C3%B6samle-a13916378
+X-SOCIALPROFILE;TYPE=github:https://github.com/pbfman
+ADR;TYPE=HOME:;;;Dresden;;;Deutschland
+END:VCARD
