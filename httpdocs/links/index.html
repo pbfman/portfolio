@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Patrick Brösamle · Software Engineer</title>
+  <meta name="description" content="Patrick Brösamle – Software Engineer aus Dresden mit Fokus auf Backend, .NET, Python und KI. Portfolio, LinkedIn und Kontakt auf einen Blick." />
+  <meta name="author" content="Patrick Brösamle" />
+  <link rel="canonical" href="https://patrick.broesamle.dev/links/" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="/links/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/links/apple-touch-icon.png" />
+  <meta name="theme-color" content="#0f172a" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#f1f5f9" media="(prefers-color-scheme: light)" />
+
+  <!-- Link-Vorschau (WhatsApp, LinkedIn, iMessage, Slack …) -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:site_name" content="Patrick Brösamle" />
+  <meta property="og:title" content="Patrick Brösamle · Software Engineer" />
+  <meta property="og:description" content="Backend, .NET, Python &amp; KI aus Dresden. Portfolio, LinkedIn und Kontakt auf einen Blick." />
+  <meta property="og:url" content="https://patrick.broesamle.dev/links/" />
+  <meta property="og:image" content="https://patrick.broesamle.dev/links/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Patrick Brösamle – Software Engineer" />
+  <meta property="profile:first_name" content="Patrick" />
+  <meta property="profile:last_name" content="Brösamle" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Patrick Brösamle · Software Engineer" />
+  <meta name="twitter:description" content="Backend, .NET, Python &amp; KI aus Dresden. Portfolio, LinkedIn und Kontakt auf einen Blick." />
+  <meta name="twitter:image" content="https://patrick.broesamle.dev/links/og-image.png" />
+
+
+  <style>
+    :root {
+      --bg: #f1f5f9;
+      --bg-glow: rgba(14, 165, 233, .14);
+      --card: #ffffff;
+      --card-hover: #f8fafc;
+      --border: #e2e8f0;
+      --border-hover: #0ea5e9;
+      --text: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --accent: #0284c7;
+      --accent-soft: rgba(14, 165, 233, .12);
+      --shadow: 0 1px 2px rgba(15, 23, 42, .06), 0 4px 16px rgba(15, 23, 42, .05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #020617;
+        --bg-glow: rgba(56, 189, 248, .12);
+        --card: #0f172a;
+        --card-hover: #1e293b;
+        --border: #1e293b;
+        --border-hover: #38bdf8;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --subtle: #64748b;
+        --accent: #38bdf8;
+        --accent-soft: rgba(56, 189, 248, .12);
+        --shadow: 0 1px 2px rgba(0, 0, 0, .3);
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, var(--bg-glow), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+
+    main {
+      max-width: 28rem;
+      margin: 0 auto;
+      padding: max(3rem, env(safe-area-inset-top)) 1rem max(2rem, env(safe-area-inset-bottom));
+    }
+
+    header { text-align: center; margin-bottom: 2rem; }
+    .avatar {
+      width: 112px; height: 112px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto 1.25rem;
+      border: 2px solid var(--accent);
+      box-shadow: 0 0 0 6px var(--accent-soft);
+      background: var(--card);
+    }
+    h1 { font-size: 1.625rem; line-height: 1.2; margin: 0 0 .375rem; letter-spacing: -.01em; }
+    .role { color: var(--accent); font-size: .8125rem; margin: 0 0 .75rem; }
+    .bio { color: var(--muted); font-size: .9375rem; margin: 0 auto; max-width: 22rem; }
+    .location {
+      display: inline-flex; align-items: center; gap: .35rem;
+      color: var(--subtle); font-size: .8125rem; margin-top: .75rem;
+    }
+    .location svg { width: 14px; height: 14px; }
+
+    .section-label {
+      color: var(--subtle);
+      font-size: .6875rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin: 1.75rem .25rem .625rem;
+    }
+
+    ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .625rem; }
+    .link {
+      display: flex; align-items: center; gap: .875rem;
+      padding: .875rem 1rem;
+      min-height: 3.75rem;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: .875rem;
+      color: var(--text);
+      text-decoration: none;
+      box-shadow: var(--shadow);
+      transition: border-color .2s, background-color .2s, transform .2s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .link:hover, .link:focus-visible { border-color: var(--border-hover); background: var(--card-hover); }
+    .link:active { transform: scale(.985); }
+    .link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .link.primary { border-color: var(--accent); }
+
+    .icon {
+      flex: none;
+      width: 2.5rem; height: 2.5rem;
+      display: grid; place-items: center;
+      border-radius: .625rem;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .icon svg { width: 20px; height: 20px; }
+    .text { flex: 1; min-width: 0; }
+    .title { display: block; font-weight: 600; font-size: .9375rem; }
+    .sub {
+      display: block; color: var(--subtle); font-size: .8125rem;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .chev { flex: none; color: var(--subtle); width: 18px; height: 18px; }
+
+    footer {
+      margin-top: 2.5rem;
+      text-align: center;
+      font-size: .75rem;
+      color: var(--subtle);
+    }
+    footer a { color: var(--subtle); }
+    footer a:hover { color: var(--accent); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .link { transition: none; }
+      .link:active { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img class="avatar" src="/links/avatar.jpg" width="112" height="112" alt="Porträt von Patrick Brösamle" />
+      <h1>Patrick Brösamle</h1>
+      <p class="role mono">Software Engineer · Backend · KI</p>
+      <p class="bio">Ich entwickle robuste Backends und Microservices und integriere KI-Lösungen – mit .NET, Python und Cloud-Technologien.</p>
+      <span class="location">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        Dresden, Deutschland
+      </span>
+    </header>
+
+    <nav aria-label="Links">
+      <ul>
+        <li>
+          <a class="link primary" href="https://patrick.broesamle.dev/">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></span>
+            <span class="text"><span class="title">Portfolio</span><span class="sub mono">patrick.broesamle.dev</span></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="https://de.linkedin.com/in/patrick-br%C3%B6samle-a13916378" target="_blank" rel="noopener noreferrer">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></span>
+            <span class="text"><span class="title">LinkedIn</span><span class="sub">Berufliches Profil &amp; Werdegang</span></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="https://github.com/pbfman" target="_blank" rel="noopener noreferrer">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></span>
+            <span class="text"><span class="title">GitHub</span><span class="sub mono">@pbfman</span></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="section-label mono">Kontakt</p>
+      <ul>
+        <li>
+          <a class="link" href="mailto:patrick@broesamle.dev">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+            <span class="text"><span class="title">E-Mail</span><span class="sub mono">patrick@broesamle.dev</span></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="link" href="/links/patrick-broesamle.vcf" download="Patrick-Broesamle.vcf">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" x2="19" y1="8" y2="14"/><line x1="22" x2="16" y1="11" y2="11"/></svg></span>
+            <span class="text"><span class="title">Kontakt speichern</span><span class="sub">Visitenkarte ins Adressbuch (.vcf)</span></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="section-label mono">Projekte</p>
+      <ul>
+        <li>
+          <a class="link" href="https://couponvault.de" target="_blank" rel="noopener noreferrer">
+            <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg></span>
+            <span class="text"><span class="title">CouponVault</span><span class="sub">Gutscheine &amp; Deals speichern und teilen</span></span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <footer>
+      © <span id="y">2026</span> Patrick Brösamle · <a href="/impressum">Impressum &amp; Datenschutz</a>
+    </footer>
+  </main>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
